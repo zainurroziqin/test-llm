@@ -1,0 +1,11 @@
+{
+  "timestamp": "20250803_165247",
+  "device": "mps",
+  "total_cases": 10,
+  "cases_improved": 7,
+  "average_improvement": 0.027718668704938842,
+  "average_original_similarity": 0.06678546591608278,
+  "average_finetuned_similarity": 0.09450413462102161,
+  "average_original_time": 10.194717931747437,
+  "average_finetuned_time": 4.857806777954101
+}
